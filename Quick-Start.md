@@ -61,3 +61,39 @@ async function multiEncrypt () {
 singleEncrypt()
 multiEncrypt()
 ```
+
+## Hashing
+
+```js
+const { fetch } = require('cryptocipher')
+
+// Single Iteration Encryption
+async function singleHash () {
+  const driver = await fetch('sha256')
+  const hashed = await driver.digest('text for encryption', 'base64')
+  /* encrypted
+    {
+        suite: 'sha256',
+        digest: 'base64',
+        data: 'rY4DqgNy/gTYFs+7RkvpwTRZWS6rGAReTuGZB75KiRA='
+    }            
+  */
+  console.info('1', hashed)
+}
+
+async function multiHash () {
+  const driver = await fetch('sha256')
+  const hashed = await driver.digestIter('text for hashing', 'base64', 16)
+  /* encrypted
+    {
+        suite: 'sha256',
+        digest: 'base64',
+        data: '10fK/T6FwCm7n3VirZ3wTpml3+UhT7tZ8yDQvJOndDU='
+    }
+  */
+  console.info(hashed)
+}
+
+singleHash()
+multiHash()
+```
