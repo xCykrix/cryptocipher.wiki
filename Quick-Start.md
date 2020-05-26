@@ -1,0 +1,52 @@
+# Getting started with CryptoCipher
+
+## Encryption and Decryption
+
+```js
+const { fetch } = require('cryptocipher')
+
+// Single Iteration Encryption
+async function singleEncrypt () {
+  const driver = await fetch('aes-256-ccm')
+  const encrypted = await driver.encrypt('text for encryption', 'ABC123DEF456GHI789JKL123MNO456PQ')
+  /* encrypted
+    {
+        suite: 'aes-256-ccm',
+        data: 'GDr5gqPUZRF3B/0aef2f3f6cfe8dc2f887b829cc19d3e6f71626',
+        aad: 'T[o70bh=-E',
+        tag: '92ec028018cec99a346dd0bb23a6650f'
+    }
+  */
+  const decrypted = await driver.decrypt(encrypted.data, 'ABC123DEF456GHI789JKL123MNO456PQ', encrypted.tag, encrypted.aad)
+  /* decrypted
+    {
+        suite: 'aes-256-ccm'
+        data: 'text for encryption'
+    }
+  */
+}
+
+async function multiEncrypt () {
+  const driver = await fetch('aes-256-ccm')
+  const encrypted = await driver.encryptIter('text for encryption', 'ABC123DEF456GHI789JKL123MNO456PQ', 2)
+  /* encrypted
+    {
+        suite: 'aes-256-ccm',
+        data: 'M^Qr+KaqNc$#&/a70524d01ed4132143cb0fdf0e71ce0ab05e96ce2c1577bfbd2e4b08c207e12ca027b3a87b94735c3512f5cb1ddc9c3c13fbee79c39fdbf07c76bafd62b54ca57068afe42bbbabb95824bd60353dc4df6344ae26c200e233ff172d1fd0919bf558e8edd7037a2ae56090217843d1cce323bb5bafd8da87a772131255a3e60d5d8ac9b5b1942b012c2efb0dca47da0b09d9',
+        aad: 'oKG}@VD?Y5',
+        tag: '6c9934802ff8f89797114178bcf5f98e'
+    }
+  */
+  console.info(encrypted)
+  const decrypted = await driver.decryptIter(encrypted.data, 'ABC123DEF456GHI789JKL123MNO456PQ', encrypted.tag, encrypted.aad, 2)
+  /* decrypted
+    {
+        suite: 'aes-256-ccm'
+        data: 'text for encryption'
+    }
+  */
+}
+
+singleEncrypt()
+multiEncrypt()
+```
