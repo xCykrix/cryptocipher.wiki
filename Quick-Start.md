@@ -2,7 +2,7 @@
 
 Thank you for installing our module! We are aiming to make getting into the basics of encryption to be secure and easy for everyone. Below is a list of snippets for getting starting with the core components of CryptoCipher and what we have to offer.
 
-## Listing Available Identifiers for `CryptoCipher#fetch()`
+## How we ensure your security!`
 
 In order to ensure that CryptoCipher will always work for a wide range of operating systems, installations, and environments, we have a curated list of requirements for each cryptographic suite that you can find [in our crypto directory, here](https://github.com/amethyst-studio/cryptocipher/blob/master/lib/driver/crypto/super.json). This is also to help to ensure that users who are inexperienced with ciphers will always use the most secure configuration available for our module and not risk users entering with a compromise between security and ease of use turning into complacency.
 
