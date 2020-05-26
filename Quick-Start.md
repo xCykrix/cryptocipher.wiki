@@ -1,17 +1,22 @@
-# Getting started with CryptoCipher
+# Getting Started
 
 Thank you for installing our module! We are aiming to make getting into the basics of encryption to be secure and easy for everyone. Below is a list of snippets for getting starting with the core components of CryptoCipher and what we have to offer.
 
-## Listing Available Identifiers
+## Listing Available Identifiers for `CryptoCipher#fetch()`
 
-In order to ensure that CryptoCipher will always work for a wide range of operating systems and installations, we have a curated list of requirements for each cryptographic suite that you can find [in our crypto directory (TODO LINK)](). This will also help to ensure that users who are newer to encryption will use the most secure configuration available for our module and not risk users entering a compromise between security and ease of using weaker secret phrases.
-
-```js
-const { getCiphers, getHashes } = require('crypto')
-// getCiphers for Encryption, getHashes for Hashing
-``` 
+In order to ensure that CryptoCipher will always work for a wide range of operating systems, installations, and environments, we have a curated list of requirements for each cryptographic suite that you can find [in our crypto directory, here](https://github.com/amethyst-studio/cryptocipher/blob/master/lib/driver/crypto/super.json). This is also to help to ensure that users who are inexperienced with ciphers will always use the most secure configuration available for our module and not risk users entering with a compromise between security and ease of use turning into complacency.
 
 ## Encryption and Decryption
+
+### Supported Ciphers
+
+Unsure of what ciphers are supported by your operating system? Run the command below in a terminal to see!
+
+```sh
+node -e "console.info(require('crypto').getCiphers().join('\n'))"
+```
+
+### Short Snippet Example
 
 ```js
 const { fetch } = require('cryptocipher')
@@ -63,6 +68,16 @@ multiEncrypt()
 ```
 
 ## Hashing
+
+### Supported Hashes
+
+Unsure of what hash algorithms are supported by your operating system? Run the command below in a terminal to see!
+
+```sh
+node -e "console.info(require('crypto').getHashes().join('\n'))"
+```
+
+### Short Snippet Example
 
 ```js
 const { fetch } = require('cryptocipher')
