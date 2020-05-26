@@ -1,5 +1,16 @@
 # Getting started with CryptoCipher
 
+Thank you for installing our module! We are aiming to make getting into the basics of encryption to be secure and easy for everyone. Below is a list of snippets for getting starting with the core components of CryptoCipher and what we have to offer.
+
+## Listing Available Identifiers
+
+In order to ensure that CryptoCipher will always work for a wide range of operating systems and installations, we have a curated list of requirements for each cryptographic suite that you can find [in our crypto directory (TODO LINK)](). This will also help to ensure that users who are newer to encryption will use the most secure configuration available for our module and not risk users entering a compromise between security and ease of using weaker secret phrases.
+
+```js
+const { getCiphers, getHashes } = require('crypto')
+// getCiphers for Encryption, getHashes for Hashing
+``` 
+
 ## Encryption and Decryption
 
 ```js
