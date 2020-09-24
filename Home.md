@@ -22,5 +22,3 @@ Our goal is to ensure that your environment will always be secure and cannot be 
 [Quickstart (HMAC)](/amethyst-studio/cryptocipher/wiki/QS-HMAC) NOT YET IMPLEMENTED
 
 [Hardening and Maintaining Safe Security](/amethyst-studio/cryptocipher/wiki/Hardening-Security)
-
-[Practical Use and Purpose](/amethyst-studio/cryptocipher/wiki/Practical-Usage)
