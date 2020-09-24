@@ -9,16 +9,16 @@ Our goal is to ensure that your environment will always be secure and cannot be 
 ## Table of Contents
 [Installing CryptoCipher](Installation)
 
-[Quickstart (Encryption)](/amethyst-studio/cryptocipher/wiki/QS-Encryption)
+[Quick Start (Encryption)](/amethyst-studio/cryptocipher/wiki/QS-Encryption)
 
-[Quickstart (Hashing)](/amethyst-studio/cryptocipher/wiki/QS-Hashing)
+[Quick Start (Hashing)](/amethyst-studio/cryptocipher/wiki/QS-Hashing)
 
-[Quickstart (RSA)](/amethyst-studio/cryptocipher/wiki/QS-RSA) NOT YET IMPLEMENTED 
+[Quick Start (RSA)](/amethyst-studio/cryptocipher/wiki/QS-RSA) NOT YET IMPLEMENTED 
 
-[Quickstart (Diffie-Hellman)](/amethyst-studio/cryptocipher/wiki/QS-Diffie-Hellman) NOT YET IMPLEMENTED
+[Quick Start (Diffie-Hellman)](/amethyst-studio/cryptocipher/wiki/QS-Diffie-Hellman) NOT YET IMPLEMENTED
 
-[Quickstart (ECDH)](/amethyst-studio/cryptocipher/wiki/QS-ECDH) NOT YET IMPLEMENTED
+[Quick Start (ECDH)](/amethyst-studio/cryptocipher/wiki/QS-ECDH) NOT YET IMPLEMENTED
 
-[Quickstart (HMAC)](/amethyst-studio/cryptocipher/wiki/QS-HMAC) NOT YET IMPLEMENTED
+[Quick Start (HMAC)](/amethyst-studio/cryptocipher/wiki/QS-HMAC) NOT YET IMPLEMENTED
 
 [Hardening and Maintaining Safe Security](/amethyst-studio/cryptocipher/wiki/Hardening-Security)
