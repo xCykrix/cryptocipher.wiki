@@ -1,10 +1,10 @@
 ## <center> v3.0 Hashing Integration </center>
 
 ```js
-const { fetch } = require('cryptocipher')
+const { getHasher } = require('cryptocipher')
 
 async function main () {
-  const driver = fetch('sha256')
+  const driver = getHasher('sha256')
 
   const digest_1 = await driver.digest({
     content: 'hello world',
