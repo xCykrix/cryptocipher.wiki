@@ -1,10 +1,10 @@
 ## <center> v3.0 Cipher Integration </center>
 
 ```js
-const { fetch } = require('cryptocipher')
+const { getCipher } = require('cryptocipher')
 
 async function main () {
-  const driver = fetch('aes256')
+  const driver = getCipher('aes256')
 
   const encrypted = await driver.encrypt({
     key: '12312312312312311231231231231231',
