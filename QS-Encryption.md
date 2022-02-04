@@ -1,4 +1,4 @@
-## <center> v3.0 Cipher Integration </center>
+## v3.0 Cipher Integration
 
 ```js
 const { getCipher } = require('cryptocipher')

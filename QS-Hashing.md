@@ -1,4 +1,4 @@
-## <center> v3.0 Hashing Integration </center>
+## v3.0 Hashing Integration
 
 ```js
 const { getHasher } = require('cryptocipher')

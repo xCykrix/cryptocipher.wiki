@@ -8,7 +8,7 @@ Here are some tips to make sure you remain protected and keep your information s
 
 ### Cipher Security Tips
 
-Always make sure to choose the right Cipher suite for your application. If strong cryptography is required, choose a more advanced suite that offers more protection. Further your information's security by making sure you use longer and full length and strong secret key(s) over repeating characters or simple passwords such as `1231231231231231`, which cripple your security as a whole.
+Always make sure to choose the right cipher suite for your application. If strong cryptography is required, choose a more advanced suite that offers more protection. Further your information's security by making sure you use longer, full length and strong secret key(s) over repeating characters or simple passwords such as `1231231231231231`, which cripple your security as a whole.
 
 CryptoCipher even supports Unicode characters in the secret key(s) to increase the complexity strength even further. The general rule of thumb is always to make sure to use uppercase, lowercase, numbers, and special characters in your secrets for increasing the overall complexity. Reducing the complexity will always reduce the security of you and your users' personal information.
 

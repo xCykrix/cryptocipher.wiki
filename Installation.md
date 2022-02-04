@@ -1,22 +1,9 @@
-## With NPM
+# Installing CryptoCipher
+
+## Using npm
+
 ```sh
- $ npm install cryptocipher@latest
-```
-
-## With Yarn
-```sh
- $ yarn add cryptocipher@latest
-```
-
-## Requiring CryptoCipher
-```js
-const { fetch } = require('cryptocipher')
-
-const CDriver = fetch('aes-256-cbc') // Encryption, Decryption
-const HDriver = fetch('sha512-256')  // Hashing
-
-CDriver.encrypt({ ... }) // SEE: Getting Started (Ciphers)
-CDriver.decrypt({ ... }) // SEE: Getting Started (Ciphers)
-
-HDriver.digest({ ... }) // SEE: Getting Started (Hashing)
+> npm install cryptocipher@latest # Install from prebuilt tar.gz
+# or
+> npm install git+https://github.com/amethyst-studio/cryptocipher # Install from GitHub source
 ```
