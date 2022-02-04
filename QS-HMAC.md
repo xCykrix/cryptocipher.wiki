@@ -1,4 +1,4 @@
-## Hmac Integration
+## HMAC Integration
 
 ```js
 const { getHmac } = require('./dist/index.js')
