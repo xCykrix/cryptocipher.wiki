@@ -1,4 +1,4 @@
-## Hashing Integration
+## Hmac Integration
 
 ```js
 const { getHmac } = require('./dist/index.js')
