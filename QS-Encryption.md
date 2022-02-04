@@ -1,16 +1,17 @@
-## v3.0 Cipher Integration
+## Cipher Implementation
 
 ```js
-const { getCipher } = require('cryptocipher')
+const { getCipher } = require('cryptocipher');
+// import { getCipher } from 'cryptocipher';
 
 async function main () {
-  const driver = getCipher('aes256')
+  const driver = getCipher('aes256');
 
   const encrypted = await driver.encrypt({
     key: '12312312312312311231231231231231',
     content: 'hello world'
-  })
-  console.info(encrypted)
+  });
+  console.info(encrypted);
   /*
   {
     content: '&7MUiLET-k=MmFX]/e56ab59568c98460ee8812cc1a51477b',
@@ -23,14 +24,13 @@ async function main () {
     content: encrypted.content,
     aad: encrypted.aad, // required if provided by encrypted
     tag: encrypted.tag // required if provided by encrypted
-  })
-  console.info(decrypted)
+  });
+  console.info(decrypted);
   /*
   {
     content: 'hello world'
   }
   */
 }
-main()
-
+main();
 ```
